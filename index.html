@@ -1,0 +1,363 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10100f">
+  <meta name="description" content="NO LIMIT — Premium men's fragrances crafted for men who dare to go beyond ordinary.">
+  <title>NO LIMIT | Beyond Limits. Beyond Ordinary.</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announcement">
+    <p>AN EXPRESSION OF POWER. AN ESSENCE OF ELEGANCE.</p>
+  </div>
+
+  <!-- NAVIGATION -->
+  <header class="header" id="header">
+    <div class="nav-container">
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+
+      <a href="#" class="logo">
+        NO<span>LIMIT</span>
+        <small>MEN'S FRAGRANCE</small>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">HOME</a>
+        <a href="#collection">COLLECTION</a>
+        <a href="#story">OUR STORY</a>
+        <a href="#signature">SIGNATURE</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="searchToggle" aria-label="Search">
+          <svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+        </button>
+
+        <button class="cart-btn" id="cartToggle" aria-label="Shopping cart">
+          <svg viewBox="0 0 24 24"><path d="M3 3h2l2.5 12.5a2 2 0 0 0 2 1.5h8.8a2 2 0 0 0 1.9-1.5L22 8H6"/><circle cx="10" cy="21" r="1"/><circle cx="18" cy="21" r="1"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="search-panel" id="searchPanel">
+      <input type="search" id="searchInput" placeholder="Search your fragrance...">
+      <button id="searchClose" aria-label="Close search">×</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow">THE NEW STANDARD OF MASCULINITY</p>
+        <h1>BEYOND<br><span>LIMITS.</span></h1>
+        <div class="gold-line"></div>
+        <p class="hero-description">
+          A fragrance is more than a scent.<br>
+          It's an identity. It's an attitude. It's YOU.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#collection" class="btn btn-gold">EXPLORE COLLECTION <span>↗</span></a>
+          <a href="#story" class="btn btn-outline">DISCOVER OUR STORY</a>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <span>01 — 04 / THE COLLECTION</span>
+        <span>CRAFTED FOR THE UNSTOPPABLE</span>
+      </div>
+
+      <div class="hero-scroll">SCROLL TO DISCOVER <span>↓</span></div>
+    </section>
+
+    <!-- BRAND INTRO -->
+    <section class="intro section-padding">
+      <p class="eyebrow">NOT MADE FOR EVERYONE</p>
+      <h2>THE WORLD HAS<br>ENOUGH <span>ORDINARY.</span></h2>
+      <p>
+        For the ones who challenge limits, define their own identity,
+        and leave a mark wherever they go. NO LIMIT is a statement
+        of confidence, individuality and timeless masculine elegance.
+      </p>
+      <span class="intro-mark">NL.</span>
+    </section>
+
+    <!-- COLLECTION -->
+    <section class="collection section-padding" id="collection">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">DISCOVER YOUR SIGNATURE</p>
+          <h2>THE <span>COLLECTION</span></h2>
+        </div>
+        <p class="section-side-text">Four expressions.<br>One fearless identity.</p>
+      </div>
+
+      <div class="filter-tabs">
+        <button class="filter-btn active" data-filter="all">ALL FRAGRANCES</button>
+        <button class="filter-btn" data-filter="intense">INTENSE</button>
+        <button class="filter-btn" data-filter="fresh">FRESH</button>
+        <button class="filter-btn" data-filter="oriental">ORIENTAL</button>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+
+        <article class="product-card" data-category="intense">
+          <div class="product-image">
+            <span class="product-tag">BESTSELLER</span>
+            <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=900&q=85" alt="Last One perfume">
+            <button class="quick-view" data-product="last-one">QUICK VIEW +</button>
+          </div>
+          <div class="product-info">
+            <div>
+              <p class="product-type">EAU DE PARFUM · INTENSE</p>
+              <h3>LAST ONE</h3>
+              <p class="product-subtitle">The unforgettable signature.</p>
+            </div>
+            <div class="product-price">
+              <span>Rs. 4,500</span>
+              <button class="add-btn" data-product="last-one" aria-label="Add Last One to cart">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="oriental">
+          <div class="product-image">
+            <span class="product-tag">EXCLUSIVE</span>
+            <img src="https://images.unsplash.com/photo-1615634260167-c8cdede054de?auto=format&fit=crop&w=900&q=85" alt="After Dark perfume">
+            <button class="quick-view" data-product="after-dark">QUICK VIEW +</button>
+          </div>
+          <div class="product-info">
+            <div>
+              <p class="product-type">EAU DE PARFUM · ORIENTAL</p>
+              <h3>AFTER DARK</h3>
+              <p class="product-subtitle">An essence of mystery.</p>
+            </div>
+            <div class="product-price">
+              <span>Rs. 4,800</span>
+              <button class="add-btn" data-product="after-dark" aria-label="Add After Dark to cart">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="fresh">
+          <div class="product-image">
+            <span class="product-tag">NEW ARRIVAL</span>
+            <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=900&q=85" alt="No Limit perfume">
+            <button class="quick-view" data-product="no-limit">QUICK VIEW +</button>
+          </div>
+          <div class="product-info">
+            <div>
+              <p class="product-type">EAU DE PARFUM · FRESH</p>
+              <h3>NO LIMIT</h3>
+              <p class="product-subtitle">Confidence without boundaries.</p>
+            </div>
+            <div class="product-price">
+              <span>Rs. 4,200</span>
+              <button class="add-btn" data-product="no-limit" aria-label="Add No Limit to cart">+</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="intense">
+          <div class="product-image">
+            <span class="product-tag">SIGNATURE</span>
+            <img src="https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?auto=format&fit=crop&w=900&q=85" alt="Pure Instinct perfume">
+            <button class="quick-view" data-product="pure-instinct">QUICK VIEW +</button>
+          </div>
+          <div class="product-info">
+            <div>
+              <p class="product-type">EAU DE PARFUM · INTENSE</p>
+              <h3>PURE INSTINCT</h3>
+              <p class="product-subtitle">Power in every impression.</p>
+            </div>
+            <div class="product-price">
+              <span>Rs. 4,600</span>
+              <button class="add-btn" data-product="pure-instinct" aria-label="Add Pure Instinct to cart">+</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="collection-note">*Product names, prices and imagery are sample launch content. Replace with your actual products before publishing.</p>
+    </section>
+
+    <!-- BRAND STATEMENT -->
+    <section class="statement">
+      <div class="statement-image"></div>
+      <div class="statement-content">
+        <p class="eyebrow">A DIFFERENT KIND OF PRESENCE</p>
+        <h2>DON'T FOLLOW<br>THE <span>ORDINARY.</span></h2>
+        <p>
+          Some men wear fragrance. Others make it their signature.
+          Choose your scent. Own your presence. Define your limits.
+        </p>
+        <a href="#collection" class="text-link">FIND YOUR SIGNATURE <span>↗</span></a>
+      </div>
+    </section>
+
+    <!-- STORY -->
+    <section class="story section-padding" id="story">
+      <div class="story-image">
+        <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=1000&q=85" alt="Luxury fragrance craftsmanship">
+        <div class="story-image-caption">THE ART OF FRAGRANCE</div>
+      </div>
+
+      <div class="story-content">
+        <p class="eyebrow">THE PHILOSOPHY OF NO LIMIT</p>
+        <h2>BUILT ON<br><span>AMBITION.</span></h2>
+        <p>
+          NO LIMIT represents a mindset. A belief that confidence
+          cannot be contained and individuality cannot be copied.
+        </p>
+        <p>
+          Every fragrance is designed to become part of your identity.
+          A lasting impression, a powerful memory, a signature that
+          speaks before you do.
+        </p>
+        <a href="#signature" class="text-link">DISCOVER THE EXPERIENCE ↗</a>
+      </div>
+    </section>
+
+    <!-- SIGNATURE BANNER -->
+    <section class="signature" id="signature">
+      <div class="signature-bg"></div>
+      <div class="signature-content">
+        <p class="eyebrow">MAKE EVERY MOMENT YOURS</p>
+        <h2>YOUR PRESENCE.<br>YOUR <span>RULES.</span></h2>
+        <p>Leave a lasting impression. Never an ordinary one.</p>
+        <a href="#collection" class="btn btn-gold">SHOP SIGNATURE SCENTS ↗</a>
+      </div>
+    </section>
+
+    <!-- BRAND BENEFITS -->
+    <section class="benefits section-padding">
+      <div class="benefit">
+        <span>01</span>
+        <h3>REFINED CHARACTER</h3>
+        <p>Distinctive fragrance profiles for confident men.</p>
+      </div>
+      <div class="benefit">
+        <span>02</span>
+        <h3>TIMELESS APPEAL</h3>
+        <p>Scents designed to complement every occasion.</p>
+      </div>
+      <div class="benefit">
+        <span>03</span>
+        <h3>YOUR SIGNATURE</h3>
+        <p>A personal expression that stays memorable.</p>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter section-padding" id="contact">
+      <p class="eyebrow">JOIN THE INNER CIRCLE</p>
+      <h2>STAY BEYOND<br><span>ORDINARY.</span></h2>
+      <p>Be the first to discover new fragrances, exclusive launches and special offers.</p>
+      <form id="newsletterForm">
+        <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
+        <button type="submit">SUBSCRIBE ↗</button>
+      </form>
+      <p class="form-message" id="newsletterMessage" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="logo footer-logo">NO<span>LIMIT</span><small>MEN'S FRAGRANCE</small></a>
+        <p>Beyond Limits. Beyond Ordinary.</p>
+      </div>
+
+      <div class="footer-column">
+        <h4>EXPLORE</h4>
+        <a href="#home">Home</a>
+        <a href="#collection">Collection</a>
+        <a href="#story">Our Story</a>
+        <a href="#signature">Signature</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>INFORMATION</h4>
+        <a href="#contact">Contact Us</a>
+        <a href="#contact">Shipping Policy</a>
+        <a href="#contact">Returns & Exchanges</a>
+        <a href="#contact">Privacy Policy</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>CONNECT</h4>
+        <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram ↗</a>
+        <a href="https://facebook.com/" target="_blank" rel="noopener">Facebook ↗</a>
+        <a href="https://tiktok.com/" target="_blank" rel="noopener">TikTok ↗</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> NO LIMIT. ALL RIGHTS RESERVED.</p>
+      <p>CRAFTED FOR THE UNSTOPPABLE.</p>
+    </div>
+  </footer>
+
+  <!-- CART OVERLAY -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+
+  <!-- CART DRAWER -->
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-header">
+      <h2>YOUR BAG <span id="drawerCount">(0)</span></h2>
+      <button id="cartClose" class="close-btn" aria-label="Close cart">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <div class="empty-cart">
+        <span>NL.</span>
+        <p>Your bag is currently empty.</p>
+        <button class="btn btn-gold" id="continueShopping">EXPLORE FRAGRANCES</button>
+      </div>
+    </div>
+
+    <div class="cart-footer">
+      <div class="subtotal">
+        <span>SUBTOTAL</span>
+        <strong id="cartSubtotal">Rs. 0</strong>
+      </div>
+      <p>Shipping charges are calculated at checkout.</p>
+      <button class="checkout-btn" id="checkoutBtn">ORDER VIA WHATSAPP ↗</button>
+    </div>
+  </aside>
+
+  <!-- PRODUCT QUICK VIEW -->
+  <div class="modal-overlay" id="productModal">
+    <div class="product-modal">
+      <button class="close-btn modal-close" id="modalClose" aria-label="Close">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
